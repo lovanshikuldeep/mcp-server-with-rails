@@ -65,4 +65,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "mcp", "~> 1.11"
+gem "mcp", "~> 1.12"
